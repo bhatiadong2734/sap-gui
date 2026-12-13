@@ -122,3 +122,4 @@ The trace files live under the SAP GUI installation folder in the sapgui\trace d
 Sap GUI is a product of SAP SE. This page is an independent reference and is not affiliated with or endorsed by SAP. SAP and Sap GUI are trademarks of SAP SE in Germany and other countries.
 
 <!-- m:a5622d8faa -->
+
